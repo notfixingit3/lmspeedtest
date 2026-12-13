@@ -307,7 +307,7 @@ Results are stored per-server, so you can benchmark the same model on different 
 
 ## 📋 Requirements
 
-- Go 1.26.0+
+- Go 1.26.0+ (CI builds with the latest stable Go so the standard library is patched)
 - Ollama or LM Studio instance (local or remote)
 
 ---

@@ -13,6 +13,9 @@ All notable changes to LMSpeedTest are documented here.
 ### Security
 - `golang.org/x/sys` 0.42.0 → 0.51.0, fixing GO-2026-5024 (`x/sys/windows`, Windows only; fixed in 0.44.0). `govulncheck` now reports no findings.
 
+### Fixed
+- CI/release/security workflows now use `go-version: 'stable'` (with `check-latest: true`) instead of `go-version-file: go.mod`, which installed exactly Go 1.26.0 and made `govulncheck` report 31 standard-library vulnerabilities. The `go 1.26.0` directive remains the minimum language version.
+
 ### Added
 - CI workflow (`.github/workflows/ci.yml`) running build, vet, `go test -race` and `govulncheck` on pushes to `main` and on pull requests
 
