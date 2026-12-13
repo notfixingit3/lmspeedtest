@@ -5,7 +5,7 @@
 Single-file Go CLI (`main.go`) that benchmarks Ollama LLM inference speed (tokens/sec) with a TUI for model selection and a dashboard for viewing results.
 
 - **Repository**: https://github.com/notfixingit3/lmspeedtest
-- **Language**: Go 1.25.8
+- **Language**: Go 1.26.0
 - **Binary**: `lmspeedtest` (checked in at repo root)
 - **Dependencies**: `charm.land/huh/v2` (TUI forms), `github.com/charmbracelet/lipgloss` (styling)
 
@@ -39,7 +39,7 @@ go build -o lmspeedtest
 ## Architecture
 
 - **Single package `main`**, all logic in `main.go` (~870 lines)
-- **No tests, no CI, no build scripts** — this is a personal/utility tool
+- **Tests and CI**: `*_test.go` files plus `.github/workflows/ci.yml` (build, vet, race tests, govulncheck); no build scripts. golangci-lint is not in CI yet (see TODO.md)
 - **State stored in `~/.lmspeedtest/`**:
   - `config.json` — Ollama host URL
   - `results.json` — last 3 benchmark results per model (capped at 3)

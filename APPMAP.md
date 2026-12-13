@@ -129,4 +129,5 @@ All terminal styling via Lipgloss. Import and use styles; don't define new ones 
 | `.goreleaser.yml` | Cross-platform builds (linux/darwin/windows × amd64/arm64), ldflags version injection |
 | `.github/workflows/release.yml` | Triggers GoReleaser on `v*` tag push |
 | `.github/workflows/security.yml` | `gosec` scan on push/PR to main |
+| `.github/workflows/ci.yml` | build, vet, `go test -race`, `govulncheck` on push to main and PRs |
 | `.github/FUNDING.yml` | GitHub Sponsors + Buy Me a Coffee links |
