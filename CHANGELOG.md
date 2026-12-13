@@ -2,6 +2,22 @@
 
 All notable changes to LMSpeedTest are documented here.
 
+## [0.4.5] - 2026-12-12
+
+### Changed
+- Released dev's `0.4.5-beta.0` version bump into `main` and finalized it as `0.4.5`
+- Dependencies: `github.com/charmbracelet/lipgloss` 1.0.0 → 1.1.1 (pulls in `termenv` 0.16.0 and `x/cellbuf` 0.0.15, the latter bumped explicitly because the pinned pre-release was incompatible with `x/ansi` 0.11.6)
+- GitHub Actions: `actions/setup-go` v6 → v7 (with `check-latest: true`), `actions/checkout` v6 → v7, `actions/upload-artifact` v4 → v7 (supersedes Dependabot PRs #1–#4)
+- Minimum Go raised from 1.25.8 to 1.26.0 (Go 1.25 is out of support; required by the updated `golang.org/x/sys`)
+
+### Security
+- `golang.org/x/sys` 0.42.0 → 0.51.0, fixing GO-2026-5024 (`x/sys/windows`, Windows only; fixed in 0.44.0). `govulncheck` now reports no findings.
+
+### Added
+- CI workflow (`.github/workflows/ci.yml`) running build, vet, `go test -race` and `govulncheck` on pushes to `main` and on pull requests
+
+---
+
 ## [0.4.4] - 2026-06-18
 
 ### Added

@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/go-1.25.8-blue?style=for-the-badge&logo=go" alt="Go Version">
+  <img src="https://img.shields.io/badge/go-1.26.0-blue?style=for-the-badge&logo=go" alt="Go Version">
+  <img src="https://github.com/notfixingit3/lmspeedtest/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI" style="height: 28px;">
   <img src="https://github.com/notfixingit3/lmspeedtest/actions/workflows/security.yml/badge.svg?branch=main" alt="gosec" style="height: 28px;">
   <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License">
   <a href="https://www.buymeacoffee.com/notfixingit">
@@ -306,7 +307,7 @@ Results are stored per-server, so you can benchmark the same model on different 
 
 ## 📋 Requirements
 
-- Go 1.25.8+
+- Go 1.26.0+
 - Ollama or LM Studio instance (local or remote)
 
 ---
